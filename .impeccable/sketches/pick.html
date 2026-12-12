@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Takvim-Blatt</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1440px;height:900px;background:#2b2a28;font-family:"Segoe UI",system-ui,sans-serif;overflow:hidden;color:#151515}
+nav{display:flex;gap:34px;padding:26px 64px;color:#f4f1ea;font-size:22px}
+nav b{margin-right:auto;font-size:26px}
+.wrap{display:grid;grid-template-columns:600px 1fr;gap:70px;padding:10px 64px}
+.stack{position:relative;height:760px}
+.sheet{position:absolute;inset:0;background:#f4f1ea;padding:30px 40px;box-shadow:0 2px 0 #d9d4c8,0 4px 0 #cfc9bc,0 6px 0 #c4beb1}
+.sheet:before{content:"";position:absolute;top:-8px;left:0;right:0;height:16px;background:radial-gradient(circle at 8px 0,#2b2a28 6px,transparent 7px) 0 0/22px 16px repeat-x}
+.top{display:flex;justify-content:space-between;font-size:22px;border-bottom:3px solid #c4122f;padding-bottom:10px;font-weight:700}
+.day{font-family:Bahnschrift,"Arial Narrow",sans-serif;font-weight:700;font-size:300px;line-height:.9;color:#c4122f;text-align:center;letter-spacing:-.04em}
+.wd{text-align:center;font-size:34px;font-weight:700;margin-top:-6px}
+.hij{text-align:center;font-size:22px;color:#555;margin:6px 0 18px}
+.t{display:grid;grid-template-columns:repeat(6,1fr);text-align:center;border-top:2px solid #151515;border-bottom:2px solid #151515}
+.t div{padding:12px 0;border-right:1px solid #151515;font-size:15px}
+.t div:last-child{border-right:0}
+.t b{display:block;font-family:Bahnschrift,"Arial Narrow",sans-serif;font-size:32px}
+.t .n{background:#c4122f;color:#fff}
+.back{color:#f4f1ea}
+.back h2{font-size:56px;font-weight:700;line-height:1.05;margin-top:40px}
+.back p{font-size:26px;margin-top:20px;color:#d7d2c6;max-width:620px}
+.cards{margin-top:46px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cards div{background:#f4f1ea;color:#151515;padding:22px;font-size:24px;border-top:6px solid #1d4f91}
+.cards b{display:block;font-family:Bahnschrift,"Arial Narrow",sans-serif;font-size:44px;color:#1d4f91}
+</style></head><body>
+<nav><b>Ayasofya Moschee Hildesheim</b><span>Über uns</span><span>Angebote</span><span>Dialog</span><span>Kontakt</span></nav>
+<div class="wrap">
+ <div class="stack"><div class="sheet">
+  <div class="top"><span>DEZEMBER 2026</span><span>HILDESHEIM</span></div>
+  <div class="day">5</div><div class="wd">SAMSTAG · CUMARTESİ</div><div class="hij">25. Dschumada II 1448</div>
+  <div class="t"><div>Sabah<b>06:07</b></div><div>Güneş<b>08:05</b></div><div>Öğle<b>12:16</b></div><div>İkindi<b>13:56</b></div><div class="n">Akşam<b>16:17</b></div><div>Yatsı<b>18:01</b></div></div>
+ </div></div>
+ <div class="back">
+  <h2>Älteste Moschee Hildesheims. Seit den 1970ern in der Nordstadt.</h2>
+  <p>Freitagspredigt auf Deutsch, Türkisch und Arabisch. Gäste sind jederzeit willkommen.</p>
+  <div class="cards"><div><b>Fr 13:00</b>Freitagsgebet</div><div><b>3. Okt.</b>Tag der offenen Moschee</div></div>
+ </div>
+</div>
+</body></html>

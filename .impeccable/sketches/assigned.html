@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Ebru & Buchseite</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1440px;height:900px;background:#191512;font-family:"Segoe UI",system-ui,sans-serif;color:#191512;overflow:hidden}
+.page{display:grid;grid-template-columns:820px 1fr;height:900px}
+.ebru{position:relative;overflow:hidden}
+.ebru svg{position:absolute;inset:0;width:100%;height:100%}
+.ebru .title{position:absolute;left:72px;bottom:80px;right:72px;background:#ece4d2;padding:36px 44px;outline:1px solid #a63a2c;outline-offset:-10px;box-shadow:inset 0 0 0 13px #ece4d2,inset 0 0 0 14px #c8963a}
+.title small{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:#a63a2c}
+.title h1{font-family:"Palatino Linotype",Palatino,serif;font-weight:400;font-size:84px;line-height:.95;margin-top:10px}
+.title p{font-size:26px;margin-top:18px;color:#3a332c}
+nav{position:absolute;top:0;left:0;right:0;display:flex;gap:34px;padding:28px 72px;color:#ece4d2;font-size:22px}
+nav b{font-family:"Palatino Linotype",serif;font-weight:400;font-size:28px;margin-right:auto}
+.leaf{background:#ece4d2;padding:120px 70px 60px;border-left:1px solid #c8963a}
+.leaf .frame{border-top:2px solid #a63a2c;border-bottom:2px solid #a63a2c;padding:22px 0}
+.leaf h2{font-family:"Palatino Linotype",serif;font-weight:400;font-size:44px}
+.leaf .date{font-size:22px;color:#6b5f52;margin:8px 0 26px}
+.row{display:grid;grid-template-columns:1fr auto;padding:14px 0;border-top:1px solid #c8963a;font-size:26px}
+.row b{font-family:"Palatino Linotype",serif;font-size:40px;font-weight:400;font-variant-numeric:tabular-nums}
+.row.next{background:#1e2846;color:#ece4d2;margin:0 -18px;padding:14px 18px}
+.jumua{margin-top:30px;font-size:24px}
+.jumua b{font-family:"Palatino Linotype",serif;font-size:56px;color:#a63a2c;font-weight:400}
+</style></head><body>
+<div class="page">
+ <div class="ebru">
+  <svg viewBox="0 0 820 900" preserveAspectRatio="xMidYMid slice">
+   <defs>
+    <filter id="m" x="0" y="0" width="100%" height="100%">
+     <feTurbulence type="fractalNoise" baseFrequency="0.006 0.018" numOctaves="3" seed="7"/>
+     <feDisplacementMap in="SourceGraphic" scale="260" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <pattern id="s" width="820" height="70" patternUnits="userSpaceOnUse">
+     <rect width="820" height="70" fill="#1e2846"/><rect y="20" width="820" height="12" fill="#c8963a"/><rect y="36" width="820" height="18" fill="#a63a2c"/><rect y="58" width="820" height="5" fill="#ece4d2"/>
+    </pattern>
+   </defs>
+   <rect x="-200" y="-200" width="1220" height="1300" fill="url(#s)" filter="url(#m)"/>
+  </svg>
+  <nav><b>Ayasofya Moschee</b><span>Über uns</span><span>Angebote</span><span>Dialog</span><span>Kontakt</span></nav>
+  <div class="title"><small>Hildesheim · Nordstadt · seit den 1970ern</small><h1>Ayasofya<br>Moschee</h1><p>Älteste Moscheegemeinde Hildesheims. Freitagspredigt auf Deutsch, Türkisch und Arabisch.</p></div>
+ </div>
+ <div class="leaf">
+  <div class="frame">
+   <h2>Gebetszeiten</h2>
+   <div class="date">Samstag, 5. Dezember · 25. Dschumada II 1448</div>
+   <div class="row"><span>Morgengebet</span><b>06:07</b></div>
+   <div class="row"><span>Sonnenaufgang</span><b>08:05</b></div>
+   <div class="row"><span>Mittagsgebet</span><b>12:16</b></div>
+   <div class="row"><span>Nachmittagsgebet</span><b>13:56</b></div>
+   <div class="row next"><span>Abendgebet · in 21 Min.</span><b>16:17</b></div>
+   <div class="row"><span>Nachtgebet</span><b>18:01</b></div>
+  </div>
+  <div class="jumua">Freitagsgebet <b>13:00</b></div>
+ </div>
+</div>
+</body></html>

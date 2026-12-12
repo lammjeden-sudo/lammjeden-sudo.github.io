@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T15:45:20+00:00",
+  "title": "Design System: Ayasofya Moschee Hildesheim",
+  "extensions": {
+    "colorMeta": {
+      "wall": {
+        "role": "neutral",
+        "displayName": "Wall",
+        "canonical": "oklch(26.5% 0.004 84.6)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252524",
+          "#434240",
+          "#62615f",
+          "#838280",
+          "#a6a5a3",
+          "#cac9c7",
+          "#efeeed"
+        ]
+      },
+      "wall-2": {
+        "role": "neutral",
+        "displayName": "Wall Shadow",
+        "canonical": "oklch(30.9% 0.005 91.6)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#434240",
+          "#62615e",
+          "#83827f",
+          "#a6a5a2",
+          "#cac9c7",
+          "#efeeed"
+        ]
+      },
+      "wall-text": {
+        "role": "neutral",
+        "displayName": "Wall Text",
+        "canonical": "oklch(95.7% 0.004 106.5)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252524",
+          "#424240",
+          "#61615f",
+          "#828280",
+          "#a5a5a3",
+          "#c9c9c7",
+          "#eeeeed"
+        ]
+      },
+      "wall-muted": {
+        "role": "neutral",
+        "displayName": "Wall Grey",
+        "canonical": "oklch(82.3% 0.008 98.9)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#43423e",
+          "#62615c",
+          "#83827d",
+          "#a6a5a1",
+          "#cac9c6",
+          "#efeeec"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Newsprint",
+        "canonical": "oklch(95.7% 0.004 106.5)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252524",
+          "#424240",
+          "#61615f",
+          "#828280",
+          "#a5a5a3",
+          "#c9c9c7",
+          "#eeeeed"
+        ]
+      },
+      "paper-2": {
+        "role": "neutral",
+        "displayName": "Second Sheet",
+        "canonical": "oklch(91.7% 0.007 106.5)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252523",
+          "#42423f",
+          "#61615e",
+          "#83837e",
+          "#a5a5a2",
+          "#c9c9c6",
+          "#eeeeed"
+        ]
+      },
+      "paper-3": {
+        "role": "neutral",
+        "displayName": "Third Sheet",
+        "canonical": "oklch(86.5% 0.010 106.6)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#252522",
+          "#42423e",
+          "#62625c",
+          "#83837d",
+          "#a5a5a0",
+          "#c9c9c5",
+          "#efefec"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(19.1% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink Grey",
+        "canonical": "oklch(39.9% 0.011 84.6)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#262522",
+          "#44423d",
+          "#64615b",
+          "#85827c",
+          "#a7a5a0",
+          "#cbc9c5",
+          "#f0eeeb"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Faded Ink",
+        "canonical": "oklch(51.9% 0.015 82.4)",
+        "tonalRamp": [
+          "#0c0b08",
+          "#272520",
+          "#45423b",
+          "#656159",
+          "#868279",
+          "#a8a49d",
+          "#ccc9c3",
+          "#f0eeea"
+        ]
+      },
+      "red": {
+        "role": "primary",
+        "displayName": "Calendar Red",
+        "canonical": "oklch(52.2% 0.202 22.2)",
+        "tonalRamp": [
+          "#230000",
+          "#4e0008",
+          "#7f0619",
+          "#b21a2c",
+          "#db474d",
+          "#f47b7a",
+          "#ffaba8",
+          "#ffdbd7"
+        ]
+      },
+      "blue": {
+        "role": "secondary",
+        "displayName": "Print Blue",
+        "canonical": "oklch(41.4% 0.118 257.5)",
+        "tonalRamp": [
+          "#010b1e",
+          "#0e2544",
+          "#22426f",
+          "#38619d",
+          "#5883c2",
+          "#83a7db",
+          "#afcbf4",
+          "#dcf0ff"
+        ]
+      },
+      "focus": {
+        "role": "tertiary",
+        "displayName": "Signal Red",
+        "canonical": "oklch(61.5% 0.212 19.0)",
+        "tonalRamp": [
+          "#240001",
+          "#50000b",
+          "#81001e",
+          "#b50a32",
+          "#de4052",
+          "#f7787e",
+          "#ffa9ab",
+          "#ffd9d9"
+        ]
+      },
+      "todo": {
+        "role": "tertiary",
+        "displayName": "Proof Yellow",
+        "canonical": "oklch(92.6% 0.150 99.3)",
+        "tonalRamp": [
+          "#110a00",
+          "#2f2400",
+          "#514100",
+          "#756000",
+          "#978200",
+          "#b6a64e",
+          "#d6cb8b",
+          "#f7f0c4"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display-numeral": {
+        "displayName": "Day Numeral",
+        "purpose": "Today's day number on the sheet, red, one per page."
+      },
+      "clock-numeral": {
+        "displayName": "Friday Clock",
+        "purpose": "The Friday prayer time, red."
+      },
+      "headline-display": {
+        "displayName": "Page Head",
+        "purpose": "h1 on the wall in hero and page heads."
+      },
+      "headline": {
+        "displayName": "Section Head",
+        "purpose": "h2 under a 4px rule head."
+      },
+      "title": {
+        "displayName": "Item Title",
+        "purpose": "h3 in ruled lists, dates, chronicle, steps."
+      },
+      "date-numeral": {
+        "displayName": "Date Numeral",
+        "purpose": "Red day numbers in upcoming dates and on peek sheets."
+      },
+      "time": {
+        "displayName": "Prayer Time",
+        "purpose": "Times in the six-column grid, tabular."
+      },
+      "label": {
+        "displayName": "Calendar Label",
+        "purpose": "Uppercase condensed labels: sheet headers, nav, column heads, form labels, buttons."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Paragraph under a page head on the wall."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, max 68ch."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Sources, captions, form hints."
+      },
+      "arabic": {
+        "displayName": "Arabic",
+        "purpose": "System Arabic face on any [lang=ar], rtl."
+      }
+    },
+    "shadows": [
+      {
+        "name": "peek-sheet",
+        "value": "filter: drop-shadow(0 14px 16px rgba(0,0,0,.4))",
+        "purpose": "Each torn-off peek sheet beside the pad."
+      },
+      {
+        "name": "taped-photo",
+        "value": "0 18px 26px -14px rgba(0,0,0,.7)",
+        "purpose": "Photo slots on the wall only; none on paper."
+      },
+      {
+        "name": "hanging-hole",
+        "value": "inset 0 1px 2px rgba(0,0,0,.6)",
+        "purpose": "The punched hole in the pad board."
+      },
+      {
+        "name": "todo-spread",
+        "value": "0 0 0 2px #ffe866",
+        "purpose": "Extends the yellow mark.todo highlight; not elevation."
+      }
+    ],
+    "motion": [
+      {
+        "name": "index-arrow",
+        "value": "transform .2s cubic-bezier(.2, .8, .2, 1); translateX(.35rem) on hover",
+        "purpose": "The red arrow in the congregation index nudges right."
+      },
+      {
+        "name": "reduced-motion-global",
+        "value": "transition: none !important; animation: none !important; scroll-behavior: auto",
+        "purpose": "All motion off under prefers-reduced-motion."
+      },
+      {
+        "name": "copy-feedback",
+        "value": "text swap to 'Kopiert' for 1600ms",
+        "purpose": "Copy-button confirmation without animation."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "nav-collapse",
+        "value": "1060px"
+      },
+      {
+        "name": "hero-stack",
+        "value": "900px"
+      },
+      {
+        "name": "split-stack",
+        "value": "860px"
+      },
+      {
+        "name": "grid-stack",
+        "value": "760px"
+      },
+      {
+        "name": "form-stack",
+        "value": "640px"
+      },
+      {
+        "name": "people-single",
+        "value": "560px"
+      },
+      {
+        "name": "phone",
+        "value": "520px"
+      },
+      {
+        "name": "brand-compact",
+        "value": "420px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Square ink button for form submits and retry only; turns Calendar Red on hover. Never used as a hero call to action.",
+      "html": "<button class=\"ds-btn\" type=\"button\">E-Mail vorbereiten</button>",
+      "css": ".ds-btn { font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; font-size: 1.2rem; background: var(--ink); color: var(--paper); border: 0; border-radius: 0; padding: .8rem 1.4rem; cursor: pointer; } .ds-btn:hover { background: var(--red); color: var(--paper); } .ds-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }"
+    },
+    {
+      "name": "Copy Button",
+      "kind": "button",
+      "refersTo": "button-copy",
+      "description": "Small outlined label beside bank details; fills ink on hover, reads 'Kopiert' after copying.",
+      "html": "<span class=\"ds-iban\">DE00 0000 0000 0000 0000 00</span><button class=\"ds-copy\" type=\"button\">Kopieren</button>",
+      "css": ".ds-iban { font-family: var(--text); font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; color: var(--ink); } .ds-copy { font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; font-size: .9rem; background: none; border: 1px solid var(--ink); border-radius: 0; padding: .1rem .55rem; margin-left: .6rem; cursor: pointer; color: var(--ink); } .ds-copy:hover { background: var(--ink); color: var(--paper); } .ds-copy:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Square near-white field with an uppercase condensed label above; Signal Red outline on focus.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-label\" for=\"ds-name\">Name *</label><input class=\"ds-input\" id=\"ds-name\" placeholder=\"\"></div>",
+      "css": ".ds-field { background: var(--paper); padding: 1rem; } .ds-label { display: block; font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .04em; font-size: 1rem; color: var(--ink); margin-bottom: .3rem; } .ds-input { width: 100%; font-family: var(--text); font-size: 1.05rem; color: var(--ink); background: #fbfaf7; border: 1px solid #8f897d; border-radius: 0; padding: .7rem .8rem; } .ds-input:focus { outline: 3px solid var(--focus); outline-offset: 0; border-color: var(--ink); }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Wall header: uppercase condensed brand and links; current page underlined in Calendar Red; 'Spenden' carries a red square.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-brand\">Ayasofya Moschee <small>Hildesheim</small></span><a href=\"#\" aria-current=\"page\">Gebetszeiten</a><a href=\"#\">Über uns</a><a href=\"#\">Kontakt</a><a class=\"ds-give\" href=\"#\">Spenden</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: 1.6rem; background: var(--wall); padding: 1.4rem 1.5rem; flex-wrap: wrap; } .ds-brand { font-family: var(--display); font-weight: 800; font-size: 1.75rem; text-transform: uppercase; color: var(--wall-text); line-height: 1; margin-right: auto; } .ds-brand small { font-weight: 500; font-size: 1.15rem; letter-spacing: .06em; color: var(--wall-muted); margin-left: .5rem; } .ds-nav a { font-family: var(--display); font-weight: 600; font-size: 1.2rem; letter-spacing: .03em; text-transform: uppercase; color: var(--wall-muted); text-decoration: none; padding: .35rem 0; border-bottom: 3px solid transparent; } .ds-nav a:hover { color: var(--wall-text); } .ds-nav a[aria-current=\"page\"] { color: var(--wall-text); border-bottom-color: var(--red); } .ds-nav a.ds-give { color: var(--wall-text); } .ds-nav a.ds-give::before { content: \"\"; display: inline-block; width: .55rem; height: .55rem; background: var(--red); margin-right: .45rem; vertical-align: .12em; } .ds-nav a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }"
+    },
+    {
+      "name": "Peek Sheets",
+      "kind": "custom",
+      "refersTo": "peek-sheet",
+      "description": "Two torn-off sheets laid beside the pad, angled and stepped, each with perforation, a red header rule, a red numeral and one line of text. Links, header turns red on hover.",
+      "html": "<div class=\"ds-wallbg2\"><a class=\"ds-mini\" href=\"#\"><div class=\"ds-mini-head\">Freitag · Cuma</div><div class=\"ds-mini-big\">13:00</div><div class=\"ds-mini-text\">Freitagsgebet, Predigt in drei Sprachen</div></a><a class=\"ds-mini\" href=\"#\"><div class=\"ds-mini-head\">Montag · Februar 2027</div><div class=\"ds-mini-big\">8</div><div class=\"ds-mini-text\">Ramadan 1448 beginnt voraussichtlich</div></a></div>",
+      "css": ".ds-wallbg2 { background: var(--wall); padding: 2rem 1.5rem 3rem; display: flex; align-items: flex-start; } .ds-mini { position: relative; display: block; width: 14.5rem; background: var(--paper); color: var(--ink); text-decoration: none; padding: 1.15rem 1rem 1rem; filter: drop-shadow(0 14px 16px rgba(0,0,0,.4)); transform: rotate(-1deg); } .ds-mini + .ds-mini { margin-left: 1rem; margin-top: 2rem; transform: rotate(1.5deg); } .ds-mini::before { content: \"\"; position: absolute; top: .4rem; left: .6rem; right: .6rem; height: 4px; background: radial-gradient(circle, var(--paper-3) 1.3px, transparent 1.5px) 0 0 / 8px 4px repeat-x; } .ds-mini::after { content: \"\"; position: absolute; left: 0; right: 0; bottom: -.3rem; height: .3rem; background: var(--paper-3); } .ds-mini-head { font-family: var(--display); font-weight: 700; font-size: .95rem; text-transform: uppercase; letter-spacing: .05em; border-bottom: 2px solid var(--red); padding-bottom: .3rem; } .ds-mini-big { font-family: var(--display); font-weight: 800; font-size: 3.6rem; line-height: .9; color: var(--red); margin-top: .45rem; text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; } .ds-mini-text { font-family: var(--text); font-size: 1rem; line-height: 1.35; margin-top: .45rem; color: var(--ink-2); } .ds-mini:hover .ds-mini-head { color: var(--red); } .ds-mini:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }"
+    },
+    {
+      "name": "Upcoming Dates",
+      "kind": "custom",
+      "refersTo": "date-numeral",
+      "description": "Ruled list of announcements: red date numeral, month label and the blue category word in the date column, heading and text beside it.",
+      "html": "<ul class=\"ds-dated\"><li><div><span class=\"d\">8</span><span class=\"m\">Feb 2027</span><span class=\"tag\">Ramadan</span></div><div><h3>Ramadan 1448 beginnt voraussichtlich am 8. Februar 2027</h3><p>Jeden Abend gemeinsames Fastenbrechen und Teravih-Gebet in der Moschee.</p></div></li><li><div><span class=\"d\">5</span><span class=\"m\">Dez 2026</span><span class=\"tag\">Gemeinde</span></div><div><h3>Unsere Website ist online</h3><p>Gebetszeiten, Termine und Ansprechpartner finden Sie ab sofort hier.</p></div></li></ul>",
+      "css": ".ds-dated { list-style: none; margin: 0; padding: 0 1rem; background: var(--paper-2); border-top: 2px solid var(--ink); } .ds-dated li { display: grid; grid-template-columns: 6.5rem minmax(0,1fr); gap: 1.5rem; padding: 1.35rem 0; border-bottom: 1px solid var(--ink); } .ds-dated .d { font-family: var(--display); font-weight: 800; font-size: 3.6rem; line-height: .85; color: var(--red); font-variant-numeric: tabular-nums; } .ds-dated .m, .ds-dated .tag { display: block; font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .06em; } .ds-dated .m { font-size: 1rem; color: var(--ink); margin-top: .35rem; } .ds-dated .tag { font-size: .9rem; letter-spacing: .05em; color: var(--blue); margin-top: .2rem; } .ds-dated h3 { font-family: var(--display); font-weight: 700; font-size: 1.7rem; line-height: 1.1; margin: 0 0 .35rem; color: var(--ink); } .ds-dated p { font-family: var(--text); color: var(--ink-2); margin: 0; }"
+    },
+    {
+      "name": "Month Table",
+      "kind": "custom",
+      "refersTo": "month-row-today",
+      "description": "The month as a takvim table: tabular times, Fridays blue, Sundays red, today's row filled red.",
+      "html": "<table class=\"ds-month\"><thead><tr><th>Tag</th><th>Morgen<small>İmsak</small></th><th>Mittag<small>Öğle</small></th><th>Nacht<small>Yatsı</small></th></tr></thead><tbody><tr class=\"fri\"><td>Fr 4.</td><td>06:06</td><td>12:15</td><td>18:01</td></tr><tr class=\"today\"><td>Sa 5.</td><td>06:07</td><td>12:16</td><td>18:01</td></tr><tr class=\"sun\"><td>So 6.</td><td>06:08</td><td>12:16</td><td>18:00</td></tr></tbody></table>",
+      "css": ".ds-month { border-collapse: collapse; width: 100%; background: var(--paper); border-top: 4px solid var(--ink); border-bottom: 2px solid var(--ink); font-variant-numeric: tabular-nums; font-family: var(--text); color: var(--ink); } .ds-month th, .ds-month td { padding: .55rem .7rem; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--paper-3); } .ds-month th:first-child, .ds-month td:first-child { text-align: left; } .ds-month thead th { font-family: var(--display); font-weight: 700; font-size: 1.05rem; text-transform: uppercase; letter-spacing: .04em; border-bottom: 2px solid var(--ink); vertical-align: bottom; line-height: 1.15; } .ds-month thead th small { display: block; font-family: var(--text); font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--ink-2); font-size: .82rem; } .ds-month td { font-size: 1.05rem; } .ds-month td:first-child { font-family: var(--display); font-weight: 700; font-size: 1.15rem; } .ds-month tr.fri td:first-child { color: var(--blue); } .ds-month tr.sun td:first-child { color: var(--red); } .ds-month tr.today td { background: var(--red); color: var(--paper); border-bottom-color: var(--red); } .ds-month tr.today td:first-child { color: var(--paper); }"
+    },
+    {
+      "name": "Taped Photo Slot",
+      "kind": "custom",
+      "refersTo": "photo-slot-wall",
+      "description": "Reserved space for the congregation's own photograph, taped to the wall; empty slots show 'Foto folgt' and hold a 12rem minimum height.",
+      "html": "<div class=\"ds-wallbg3\"><figure class=\"ds-photo\"><div class=\"ds-frame\"><span class=\"ds-slot\">Foto folgt</span></div><figcaption>Der Gebetsraum</figcaption></figure></div>",
+      "css": ".ds-wallbg3 { background: var(--wall); padding: 2.5rem 1.5rem; } .ds-photo { position: relative; margin: 0; max-width: 26rem; background: var(--wall-2); box-shadow: 0 18px 26px -14px rgba(0,0,0,.7); } .ds-photo::before { content: \"\"; position: absolute; top: -.7rem; left: 50%; width: 5.5rem; height: 1.5rem; margin-left: -2.75rem; background: rgba(233,228,214,.55); transform: rotate(-2deg); z-index: 1; } .ds-frame { min-height: 12rem; display: grid; place-items: end start; padding: 1rem; } .ds-slot { font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: #9f998d; font-size: 1rem; } .ds-photo figcaption { font-family: var(--text); font-size: .95rem; color: var(--wall-muted); padding: .65rem .9rem .8rem; background: var(--wall-2); border-top: 1px solid #45433f; }"
+    },
+    {
+      "name": "Note",
+      "kind": "card",
+      "refersTo": "note",
+      "description": "Full 2px ink frame, no fill, no side bar; red frame for warnings. The only boxed element on paper.",
+      "html": "<div class=\"ds-note\"><h3>Gut zu wissen</h3><p>Bis zum Umzug finden alle Gebete wie gewohnt in der Leunisstraße 31 statt.</p></div><div class=\"ds-note ds-note-red\"><p><mark class=\"ds-todo\">Muster – vor Veröffentlichung rechtlich prüfen lassen.</mark></p></div>",
+      "css": ".ds-note { border: 2px solid var(--ink); padding: 1.1rem 1.25rem; background: var(--paper); color: var(--ink); font-family: var(--text); margin-bottom: 1rem; } .ds-note-red { border-color: var(--red); } .ds-note h3 { font-family: var(--display); font-weight: 700; font-size: 1.35rem; line-height: 1.1; margin: 0 0 .5rem; } .ds-note p { margin: 0; } .ds-todo { background: var(--todo); color: var(--ink); box-shadow: 0 0 0 2px var(--todo); cursor: help; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Today's Sheet on the Kitchen Wall",
+    "overview": "The site is the tear-off prayer calendar (takvim yaprağı) that hangs in Turkish kitchens, printed on thin near-neutral newsprint and pinned to a dark wall. The homepage opens on a paper band showing today's prayers as a day line: the six times sit at their real positions between morning and night, a red dot marks the present moment, the day so far is drawn in solid ink, and the next prayer is printed in red with a live countdown. (It replaced the original tear-off sheet at the user's request.) Everything else is a sheet of the same calendar press (peek sheets, the Friday sheet, the month table, upcoming dates) or plain ruled text on paper.\n\nDensity is that of a printed calendar: black hairline rules and heavy rule heads do the structuring work that boxes and cards do on other sites. Type is a bold condensed grotesque for every number, heading and label, over a plain grotesque text face; the numbers are the loudest thing on every page. Colour is ink on paper with two print colours: calendar red for the day, Sundays and the next prayer, and a second print blue for the congregation's own board and notices. The dark wall frames the paper; it is never a surface for content blocks of its own other than the hero, page heads, the photo wall and the footer.\n\nThe world explicitly refuses the category default of green and gold, arabesque patterns, and a dome photograph under a centred headline. Photo slots are reserved for the congregation's own pictures, taped to the wall; they are never filled with stock images of other mosques.",
+    "keyCharacteristics": [
+      "Newsprint paper (#f1f1ee) on a dark wall (#262523); black ink; calendar red and print blue as the only colours.",
+      "Barlow Condensed (500/700/800) for numerals, headings and labels; Barlow (400/600) for text. Both self-hosted.",
+      "Structure by rules: 4px rule heads, 2px table and list borders, 1px hairlines between rows.",
+      "Square corners everywhere; the hanging hole on the pad board is the only circle.",
+      "Paper objects cast soft drop shadows onto the wall; nothing on paper is lifted.",
+      "One motion moment: the day line updates the pad on first arrival."
+    ],
+    "rules": [
+      {
+        "name": "The Two Print Colours Rule",
+        "body": "The palette is ink plus red plus blue, as a calendar press would have it. Red marks time (today, the next prayer, Sundays, dates); blue marks the congregation (its board, its notices, Fridays). No third hue enters, and no tint, gradient or transparency of either is used as a surface.",
+        "section": "colors"
+      },
+      {
+        "name": "The Yellow Means Unconfirmed Rule",
+        "body": "Yellow appears only on `mark.todo`. Any unconfirmed fact is wrapped in it; nothing else may be yellow, so the board can see at a glance what is still open.",
+        "section": "colors"
+      },
+      {
+        "name": "The Numbers Are the Headline Rule",
+        "body": "On any calendar surface the numeral outranks the words: the day, the next time, the Friday clock and the dates are set larger than any heading beside them, in Barlow Condensed with tabular figures.",
+        "section": "typography"
+      },
+      {
+        "name": "The Bilingual Line Rule",
+        "body": "German leads, Turkish follows on the same line or directly under it in Ink Grey and lighter weight (Samstag Cumartesi, Morgen İmsak). Arabic is set in its own system face with `dir=\"rtl\"`, never in Barlow.",
+        "section": "typography"
+      },
+      {
+        "name": "The Only On The Wall Rule",
+        "body": "Shadows exist only where paper hangs on the wall (pad, peek sheets, taped photos). A shadow on a paper ground, or on an element inside a sheet, is a card and is wrong.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** build every new surface as a sheet of the same calendar or the back of one: paper ground, ink text, rules for structure.",
+      "**Do** set numbers (dates, times, years, counts) in Barlow Condensed with tabular figures, larger than the words beside them.",
+      "**Do** use Calendar Red for today, the next prayer, Sundays and dates; use Print Blue for the congregation's own board, notices and Fridays.",
+      "**Do** open sections with a 4px ink rule head and separate rows with 1px ink hairlines.",
+      "**Do** keep every corner square (0px).",
+      "**Do** wrap every unconfirmed fact in `<mark class=\"todo\">` so it shows yellow until the board confirms it.",
+      "**Do** reserve real photo slots with tape and a \"Foto folgt\" label for the congregation's own pictures.",
+      "**Do** keep the page still on arrival: no entrance animations; the day line's clock-driven dot is the only movement.",
+      "**Do** pair German with Turkish on calendar labels, and set Arabic in its own face with `dir=\"rtl\"`."
+    ],
+    "donts": [
+      "**Don't** use cards: no filled, shadowed or rounded boxes on paper; group with rules or a full 2px note frame instead.",
+      "**Don't** use pills or rounded chips for tags, buttons or filters.",
+      "**Don't** use gradients as surfaces, backgrounds or text fills; the perforation dot row is the only gradient in the system.",
+      "**Don't** put kickers or eyebrow labels above headings; a category word belongs in the date column of a dated list.",
+      "**Don't** use green, gold, arabesque or geometric Islamic patterns, or a dome photo under a centred headline.",
+      "**Don't** warm the paper toward cream (#f3f1ec was rejected); Newsprint stays #f1f1ee.",
+      "**Don't** set Calendar Red as text on the wall.",
+      "**Don't** add hero buttons; the first viewport navigates through the menu and in-text links only.",
+      "**Don't** fill photo slots with stock photos of other mosques.",
+      "**Don't** load fonts from a third party; Barlow and Barlow Condensed are self-hosted."
+    ]
+  }
+}

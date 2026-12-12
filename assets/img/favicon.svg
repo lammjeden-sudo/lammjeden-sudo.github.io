@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Abreißkalender: blaue Pappe, Papierblatt, rote Linie -->
+  <rect x="3" y="2" width="26" height="8" fill="#1c4a8a"/>
+  <rect x="3" y="10" width="26" height="20" fill="#f3f1ec"/>
+  <rect x="6" y="13" width="20" height="2" fill="#c3132e"/>
+  <rect x="11" y="18" width="10" height="9" fill="#c3132e"/>
+</svg>
